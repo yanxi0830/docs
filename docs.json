@@ -57,12 +57,10 @@
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "OpenAI Compatible API",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "api-reference/openai/chat/create",
+              "api-reference/openai/models/get"
             ]
           }
         ]

@@ -16,13 +16,13 @@
     },
     "servers": [
       {
-        "url": "https://api.openai.com/v1"
+        "url": "https://api.llama.com/compat/v1"
       }
     ],
     "security": [
-      {
-        "ApiKeyAuth": []
-      }
+        {
+        "bearerAuth": []
+        }
     ],
     "tags": [
       {
@@ -236,7 +236,7 @@
               }
             ]
           },
-          "description": "**Starting a new project?** We recommend trying [Responses](https://platform.openai.com/docs/api-reference/responses) \nto take advantage of the latest OpenAI platform features. Compare\n[Chat Completions with Responses](https://platform.openai.com/docs/guides/responses-vs-chat-completions?api-mode=responses).\n\n---\n\nCreates a model response for the given chat conversation. Learn more in the\n[text generation](https://platform.openai.com/docs/guides/text-generation), [vision](https://platform.openai.com/docs/guides/vision),\nand [audio](https://platform.openai.com/docs/guides/audio) guides.\n\nParameter support can differ depending on the model used to generate the\nresponse, particularly for newer reasoning models. Parameters that are only\nsupported for reasoning models are noted below. For the current state of \nunsupported parameters in reasoning models, \n[refer to the reasoning guide](https://platform.openai.com/docs/guides/reasoning).\n"
+          "description": "Create Chat Completion"
         }
       },
       "/chat/completions/{completion_id}": {
@@ -3636,6 +3636,12 @@
               "variant_constructor": "FileContentPart"
             }
           }
+        }
+      },
+      "securitySchemes": {
+        "bearerAuth": {
+            "type": "http",
+            "scheme": "bearer"
         }
       }
     }
